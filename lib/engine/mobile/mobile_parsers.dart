@@ -5,9 +5,9 @@ import 'package:html/parser.dart' as html_parser;
 import '../../core/errors/engine_exception.dart';
 import '../models.dart';
 
-/// Permanent gateway used by the original Node engine. It redirects to the
-/// current live domain, so the mobile app never has to cache a domain.
-const String mobileGateway = 'https://animevietsub.info';
+/// Gateway used by the Node and mobile engines. It redirects to the current
+/// live domain, so the app never has to cache a rotating domain.
+const String mobileGateway = 'https://animevietsub.fan';
 
 /// Absolute URL for an anime's episode page.
 Uri mobileAnimePageUrl(

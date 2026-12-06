@@ -33,8 +33,8 @@ engine and requires none of the desktop tooling.
 **Linux**
 
 ```bash
-tar -xzf anime-tui-native-2.0.0-linux-x86_64.tar.gz
-./anime-tui-native-2.0.0-linux-x86_64/anime_tui_native
+tar -xzf anime-tui-native-2.0.1-linux-x86_64.tar.gz
+./anime-tui-native-2.0.1-linux-x86_64/anime_tui_native
 ```
 
 **Windows**
@@ -53,7 +53,7 @@ blocks the ad-hoc-signed build, right-click the app and choose **Open**.
 The release is a universal APK (arm64-v8a, armeabi-v7a, x86_64):
 
 ```bash
-adb install -r anime-tui-native-2.0.0-android.apk
+adb install -r anime-tui-native-2.0.1-android.apk
 ```
 
 Or copy the APK to the device and open it, allowing installs from the file

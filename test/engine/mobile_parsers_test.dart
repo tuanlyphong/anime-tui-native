@@ -206,11 +206,11 @@ void main() {
     test('routes anime pages through the permanent gateway', () {
       expect(
         mobileAnimePageUrl('https://live.test/phim/naruto').toString(),
-        'https://animevietsub.info/phim/naruto/xem-phim.html',
+        'https://animevietsub.fan/phim/naruto/xem-phim.html',
       );
       expect(
         mobileAnimePageUrl('https://live.test/phim/naruto/').toString(),
-        'https://animevietsub.info/phim/naruto/xem-phim.html',
+        'https://animevietsub.fan/phim/naruto/xem-phim.html',
       );
     });
 
@@ -219,7 +219,7 @@ void main() {
         mobileEpisodePageUrl(
           'https://live.test/phim/naruto/tap-1-111.html',
         ).toString(),
-        'https://animevietsub.info/phim/naruto/tap-1-111.html',
+        'https://animevietsub.fan/phim/naruto/tap-1-111.html',
       );
       expect(
         mobileEpisodeId(

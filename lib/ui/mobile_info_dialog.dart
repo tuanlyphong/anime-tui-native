@@ -47,7 +47,7 @@ Future<void> showMobileInfoDialog(
               ),
               const SizedBox(height: 18),
               Text(
-                'v2.0.0 · sideload build',
+                'v2.0.1 · sideload build',
                 style: theme.textTheme.labelSmall?.copyWith(
                   color: scheme.onSurfaceVariant,
                 ),

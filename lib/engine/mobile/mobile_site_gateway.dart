@@ -24,7 +24,7 @@ class MobileSiteGateway implements MobileSearchSource {
     Duration timeout = const Duration(seconds: 20),
     int maxSearchPages = 10,
   })  : _client = client ?? http.Client(),
-        _gateway = gateway ?? Uri.parse('https://animevietsub.fan'),
+        _gateway = gateway ?? Uri.parse(mobileGateway),
         _originResolver = originResolver,
         _timeout = timeout,
         _maxSearchPages = maxSearchPages < 1 ? 1 : maxSearchPages;

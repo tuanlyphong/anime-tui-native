@@ -154,7 +154,7 @@ class AppSidebar extends StatelessWidget {
                 ? Align(
                     alignment: Alignment.centerLeft,
                     child: Text(
-                      'v2.0.0',
+                      'v2.0.1',
                       style: Theme.of(context)
                           .textTheme
                           .labelSmall
